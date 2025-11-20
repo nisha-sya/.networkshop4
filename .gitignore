@@ -1,0 +1,16 @@
+# Visual Studio temporary files
+.vs/
+*.vsidx
+*.user
+*.cache
+*.suo
+
+# Build folders
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio database files
+*.VC.opendb
+*.VC.db
